@@ -1,6 +1,6 @@
 # Horizon Daily - 2026-12-29
 
-> Analyzed 70 items, but none met the importance threshold.
+> Analyzed 51 items, but none met the importance threshold.
 
 No significant developments today. This might indicate:
 - A quiet day in your tracked sources
